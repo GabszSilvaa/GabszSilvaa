@@ -1,10 +1,5 @@
 
 
-Gabriel Silva Costa_Database_Foundations_–_Português_Award_Of_Completion_on_the_27th_of_Novembro__2026_editado.pdf
-PDF
-
-Gabriel Silva Costa_Java_Foundations_–_Português_Award_Of_Completion_on_the_27th_of_Novembro__2026_editado.pdf
-PDF
 <img src="banner.svg" alt="Gabriel Silva" width="100%">
 
 
