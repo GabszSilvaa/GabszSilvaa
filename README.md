@@ -1,5 +1,3 @@
-
-
 <img src="banner.svg" alt="Gabriel Silva" width="100%">
 
 
@@ -82,6 +80,13 @@ Gosto de aprender por meio de projetos práticos, explorar novas tecnologias e t
 
 
 
+### 🔴 Oracle Academy
+
+- **Java Foundations – Português** — Concluído em 27/11/2026.
+- **Database Foundations – Português** — Concluído em 27/11/2026.
+
+
+
 ### 🔵 Cisco
 
 - **Introduction to Modern AI** — [Ver certificado digital no Credly](https://www.credly.com/badges/a8673095-5f77-47cd-ada1-4c193d408bea/public_url)
@@ -140,43 +145,3 @@ Acredito que a tecnologia está sempre evoluindo e que aprender continuamente é
 <p align="center">
   <i>💡 Aprendendo, desenvolvendo e evoluindo um projeto de cada vez.</i>
 </p>
-PEGUE ESSE README E COLOQUE ESSES 2 CERTIFICADOS DA ORACLE NELE
-
-Perfeito! Analisei os dois certificados enviados. São certificados oficiais da Oracle Academy, concluídos em 27 de novembro de 2026:
-
-Java Foundations – Português
-
-Database Foundations – Português
-
-Vou adicionar uma nova seção chamada Oracle Academy, mantendo a organização do seu README e separando os certificados por instituição.
-
-A seção ficará assim:
-
-🔴 Oracle Academy
-Java Foundations – Português — Concluído em 27/11/2026.
-
-Database Foundations – Português — Concluído em 27/11/2026.
-
-Onde colocar?
-
-Minha recomendação é inserir essa seção logo depois dos certificados do Google Cloud e antes da Cisco.
-
-Assim, sua seção de certificações ficará organizada desta maneira:
-
-🔵 Google Cloud
-
-🔴 Oracle Academy
-
-🔵 Cisco
-
-🟠 Amazon Web Services (AWS)
-
-Uma sugestão importante: coloque os dois arquivos PDF em uma pasta chamada certificados no seu GitHub. Assim, podemos transformar os nomes dos certificados em links clicáveis para que recrutadores possam abrir e visualizar os documentos diretamente pelo README.
-
-Isso deixa seu perfil mais profissional e facilita a comprovação das suas qualificações.
-
-
-
-
-
-⋮⋮⋮⋮
