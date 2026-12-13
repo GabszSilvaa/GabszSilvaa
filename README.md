@@ -1,13 +1,5 @@
 <img src="banner.svg" alt="Gabriel Silva" width="100%">
 
-
-
-
-
-
-
-
-
 # 👋 Olá, eu sou Gabriel Silva!
 
 ### 💻 Ciência da Computação | Inteligência Artificial | Machine Learning
@@ -77,22 +69,20 @@ Gosto de aprender por meio de projetos práticos, explorar novas tecnologias e t
 - **Mordenize Infrastructure And Applications With Google Cloud** — [Ver badge](https://www.skills.google/public_profiles/b791f51b-3284-40b8-9ec0-546bc1fae7f4/badges/29258254)
 - **Trust And Security With Google Cloud** — [Ver badge](https://www.skills.google/public_profiles/b791f51b-3284-40b8-9ec0-546bc1fae7f4/badges/29258466)
 
-
-
 ### 🔴 Oracle Academy
 
 - **Java Foundations – Português** — Concluído em 27/11/2026. — [Ver certificado (PDF)](certificados/Java-Foundations-Oracle.pdf)
 - **Database Foundations – Português** — Concluído em 27/11/2026. — [Ver certificado (PDF)](certificados/Database-Foundations-Oracle.pdf)
 
-
-
 ### 🔵 Cisco
 
 - **Introduction to Modern AI** — [Ver certificado digital no Credly](https://www.credly.com/badges/a8673095-5f77-47cd-ada1-4c193d408bea/public_url)
 
+- **Cisco Networking Academy Learn-A-Thon 2026** — [Ver certificado digital no Credly](https://www.credly.com/badges/f4b5694b-f9f7-4c66-a4d2-f4355a4147ad/public_url)
 
-
-
+<a href="https://www.credly.com/badges/f4b5694b-f9f7-4c66-a4d2-f4355a4147ad/public_url" target="_blank">
+  <img src="https://images.credly.com/images/7bf55491-f0df-488f-84bf-4d51ada45316/linkedin_thumb_blob" alt="Cisco Networking Academy Learn-A-Thon 2026" width="150">
+</a>
 
 ### 🟠 Amazon Web Services (AWS)
 
